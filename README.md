@@ -23,4 +23,4 @@ Opens on `http://localhost:5173`. Backend should be running on `http://localhost
 
 ---
 
-*Built for the Primetrade.ai intern assignment — June 2026*
+*Built As an Assignment*
